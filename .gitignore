@@ -1,0 +1,6 @@
+# Datos: nunca se suben (la app los lee en el navegador)
+captura/
+*.xlsx
+*.xls
+*.pdf
+.DS_Store
